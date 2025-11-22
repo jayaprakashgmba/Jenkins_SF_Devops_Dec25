@@ -1,0 +1,47 @@
+{
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/bower_components": true,
+    "**/.sf": true,
+    "**/.sfdx": true
+  },
+  "xml.preferences.showSchemaDocumentationType": "none",
+  "salesforcedx-vscode-core.show-cli-success-msg": false
+}
+{
+    "terminal.integrated.env.osx": {
+        "PATH": "/opt/homebrew/bin:${env:PATH}"
+    },
+
+    "salesforcedx-vscode-core.push-or-deploy-on-save.enabled": true,
+
+    "java.home": "/opt/homebrew/opt/openjdk@17",
+    "salesforcedx-vscode-apex.java.home": "/opt/homebrew/opt/openjdk@17",
+
+    "editor.formatOnSave": true,
+
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+    "[apex]": {
+        "editor.defaultFormatter": "salesforce.salesforcedx-vscode-apex"
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[css]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[soql]": {
+        "editor.defaultFormatter": "salesforce.salesforcedx-vscode-soql"
+    },
+
+    "git.autofetch": true,
+    "git.enableSmartCommit": true,
+    "git.confirmSync": false
+}
